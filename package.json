@@ -1,15 +1,27 @@
 {
-  "name": "bmi_calculator",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "my-react-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-anchor-link-smooth-scroll": "^1.0.2",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.3.0"
+  },
   "dependencies": {
-    "express": "^5.2.1"
+    "@heroicons/react": "^2.2.0",
+    "framer-motion": "^14.6.0",
+    "react": "^19.3.1",
+    "react-anchor-link-smooth-scroll": "^1.0.12",
+    "react-dom": "^19.3.1"
   }
 }
